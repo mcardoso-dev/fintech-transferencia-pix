@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Transferência PIX — Seu dinheiro, com clareza.</title>
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Fonte Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- CSS externo separado -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-[#F6F8F7] text-[#111827] min-h-screen flex flex-col">
+
+  <!-- Barra superior de navegação principal -->
+  <header class="bg-white border-b border-gray-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <!-- Identidade / Usuário -->
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-full bg-[#15803D] text-white font-semibold text-sm flex items-center justify-center">
+          MC
+        </div>
+        <div class="leading-tight">
+          <p class="text-sm font-semibold text-gray-900">Matheus Cardoso</p>
+          <p class="text-xs text-gray-500">Conta pessoal</p>
+        </div>
+      </div>
+
+      <!-- Menu de navegação -->
+      <nav aria-label="Navegação principal" class="hidden md:flex items-center gap-6 text-sm font-medium">
+        <a href="#" class="text-[#15803D] font-semibold">Início</a>
+        <a href="#" class="text-gray-600 hover:text-gray-900 transition">Extrato</a>
+        <a href="#" class="text-gray-600 hover:text-gray-900 transition">Perfil</a>
+      </nav>
+
+      <!-- Ação Sair -->
+      <a href="#" class="inline-flex items-center gap-1.5 text-sm font-medium text-gray-600 hover:text-gray-900 transition">
+        <span>Sair</span>
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1" />
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- Subbarra de breadcrumb e saldo -->
+  <div class="max-w-6xl w-full mx-auto px-4 sm:px-6 pt-5 pb-2 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-xs sm:text-sm text-gray-500">
+    <a href="#" class="inline-flex items-center gap-1.5 hover:text-gray-800 transition font-medium">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+      </svg>
+      <span>Início / Transferência PIX</span>
+    </a>
+    <p>
+      Saldo disponível: <strong class="font-semibold text-gray-800">R$ 8.719,50</strong>
+    </p>
+  </div>
+
+  <!-- Conteúdo principal -->
+  <main class="flex-1 flex flex-col items-center justify-center px-4 py-6 sm:py-10">
+    <section aria-labelledby="titulo-pix" class="fintech-card w-full max-w-lg bg-white rounded-2xl border border-gray-100 p-6 sm:p-8">
+      
+      <!-- Ícone topo do card -->
+      <div class="w-11 h-11 rounded-xl bg-[#EAF6EE] text-[#15803D] flex items-center justify-center mb-5">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+        </svg>
+      </div>
+
+      <!-- Título e subtítulo -->
+      <h1 id="titulo-pix" class="text-2xl sm:text-[26px] font-bold text-gray-900 tracking-tight">
+        Transferência PIX
+      </h1>
+      <p class="text-sm text-gray-500 mt-1">
+        Simples, rápido e sem tarifas. Para quem você vai enviar?
+      </p>
+
+      <!-- Formulário -->
+      <form action="#" method="post" class="mt-6 space-y-5">
+        
+        <!-- Campo Chave PIX -->
+        <div>
+          <label for="chave-pix" class="block text-xs font-semibold text-gray-700 mb-1.5">
+            Chave PIX
+          </label>
+          <div class="relative">
+            <input
+              id="chave-pix"
+              name="chave-pix"
+              type="text"
+              value="jose.cardoso@email.com"
+              class="fintech-input w-full rounded-xl border border-gray-200 bg-white px-3.5 py-2.5 pr-10 text-sm text-gray-800 font-medium focus:outline-none"
+            />
+            <span class="absolute inset-y-0 right-3 flex items-center text-gray-400" aria-hidden="true">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </span>
+          </div>
+          <p class="text-xs text-gray-400 mt-1.5">
+            CPF, celular, e-mail ou chave aleatória.
+          </p>
+        </div>
+
+        <!-- Cartão Destinatário Encontrado -->
+        <div class="rounded-xl bg-[#EEF8F1] border border-[#D4ECDC] p-4">
+          <div class="flex items-center gap-1.5 text-xs font-semibold text-[#15803D] mb-2.5">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            <span>Destinatário encontrado</span>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-white border border-[#D4ECDC] text-[#15803D] font-bold text-xs flex items-center justify-center shrink-0">
+              JC
+            </div>
+            <div>
+              <p class="text-sm font-semibold text-gray-900">Jose Cardoso</p>
+              <p class="text-xs text-gray-500">Banco do Brasil · CPF ***.482.***-09</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Campo Valor -->
+        <div>
+          <label for="valor-pix" class="block text-xs font-semibold text-gray-700 mb-1.5">
+            Valor
+          </label>
+          <div class="fintech-input flex items-center rounded-xl border border-gray-200 bg-white px-4 py-3">
+            <span class="text-base font-medium text-gray-400 mr-2">R$</span>
+            <input
+              id="valor-pix"
+              name="valor-pix"
+              type="text"
+              value="250,00"
+              class="w-full text-2xl font-bold text-gray-900 bg-transparent focus:outline-none"
+            />
+          </div>
+        </div>
+
+        <!-- Resumo de tarifa e saldo -->
+        <div class="border-t border-gray-100 pt-4 space-y-2 text-xs sm:text-sm">
+          <div class="flex items-center justify-between">
+            <span class="text-gray-500">Tarifa da transferência</span>
+            <span class="font-semibold text-[#15803D]">Grátis</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="text-gray-500">Saldo após o envio</span>
+            <span class="font-bold text-gray-900">R$ 8.469,50</span>
+          </div>
+        </div>
+
+        <!-- Botão principal -->
+        <button
+          type="submit"
+          class="fintech-btn w-full rounded-xl bg-[#15803D] hover:bg-[#116932] text-white font-semibold text-sm py-3.5 px-4 inline-flex items-center justify-center gap-2 transition cursor-pointer"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+          </svg>
+          <span>Confirmar transferência de R$ 250,00</span>
+        </button>
+
+        <p class="text-center text-xs text-gray-400">
+          Confira os dados. O envio do PIX é imediato.
+        </p>
+      </form>
+    </section>
+
+    <!-- Selo abaixo do card -->
+    <div class="mt-5 inline-flex items-center gap-1.5 text-xs text-gray-500">
+      <svg class="w-4 h-4 text-[#15803D]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+      </svg>
+      <span>Sua transferência está protegida.</span>
+    </div>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="border-t border-gray-200 bg-white/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-gray-500">
+      <p>© 2026 · Seu dinheiro, com clareza.</p>
+      <div class="flex items-center gap-4">
+        <span class="inline-flex items-center gap-1">
+          <svg class="w-3.5 h-3.5 text-[#15803D]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+          </svg>
+          Ambiente seguro
+        </span>
+        <a href="#" class="text-[#15803D] font-medium hover:underline">Precisa de ajuda?</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

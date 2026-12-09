@@ -1,0 +1,43 @@
+/* Configurações globais e tipografia */
+:root {
+  --cor-primaria: #15803d;
+  --cor-primaria-hover: #116932;
+  --cor-fundo: #f6f8f7;
+  --cor-borda-foco: #16a34a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--cor-fundo);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Elevação suave do card central */
+.fintech-card {
+  box-shadow: 0 10px 28px -6px rgba(17, 24, 39, 0.06),
+              0 4px 10px -4px rgba(17, 24, 39, 0.04);
+}
+
+/* Estados de foco nos inputs */
+.fintech-input {
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fintech-input:focus,
+.fintech-input:focus-within {
+  border-color: var(--cor-borda-foco);
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.14);
+}
+
+/* Efeito sutil no botão de confirmação */
+.fintech-btn {
+  box-shadow: 0 4px 12px rgba(21, 128, 61, 0.22);
+}
+
+.fintech-btn:active {
+  transform: translateY(1px);
+}
